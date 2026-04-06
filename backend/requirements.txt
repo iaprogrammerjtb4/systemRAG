@@ -1,0 +1,46 @@
+fastapi
+uvicorn[standard]
+
+pydantic>=2
+pydantic-settings
+python-dotenv
+
+httpx
+tenacity
+orjson
+
+# Rate limiting
+slowapi
+
+# Parsing de documentos
+unstructured
+
+# LangGraph / LangChain (RAG)
+langgraph
+langchain-core
+langchain-text-splitters
+langchain-community
+
+# Vector DB
+chromadb
+pinecone
+
+# Embeddings/LLMs
+openai
+anthropic
+
+# Hybrid retrieval
+rank-bm25
+
+# Re-ranking opcional (Cross-encoder / Cohere)
+cohere
+sentence-transformers
+
+# Conectores Google/Microsoft
+google-api-python-client
+google-auth
+google-auth-oauthlib
+
+msal
+msgraph-sdk
+
